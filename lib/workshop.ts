@@ -1,18 +1,18 @@
 export const workshop = {
   logoPath: "/sen-logo.png",
-  date: "22nd Nov",
+  date: "25th Nov",
   time: "8 PM",
   duration: "90 minutes",
   vimeoVideoUrl: "https://player.vimeo.com/video/1203762169",
-  whatsappGroupLink: "https://chat.whatsapp.com/FfhxCBoDju3GBfrLA71KW6",
+  whatsappGroupLink: "https://chat.whatsapp.com/EgsVvJPdGZjAu3mRgsTmI8",
 };
 
 export const campaignZoomLinks = {
-  email: "https://us06web.zoom.us/webinar/register/9017949999984/WN_CMFBayBDTJyEDQgttsZGIg",
-  whatsapp: "https://us06web.zoom.us/webinar/register/1917950000088/WN_CMFBayBDTJyEDQgttsZGIg",
-  "workshop-workflow": "https://us06web.zoom.us/webinar/register/9817950000223/WN_CMFBayBDTJyEDQgttsZGIg",
-  instagram: "https://us06web.zoom.us/webinar/register/6517950000351/WN_CMFBayBDTJyEDQgttsZGIg",
-  facebook: "https://us06web.zoom.us/webinar/register/2517950000489/WN_CMFBayBDTJyEDQgttsZGIg",
-  "facebook-group": "https://us06web.zoom.us/webinar/register/2517950000489/WN_CMFBayBDTJyEDQgttsZGIg",
-  tiktok: "https://us06web.zoom.us/webinar/register/9017950000642/WN_CMFBayBDTJyEDQgttsZGIg",
+  email: "https://us06web.zoom.us/webinar/register/2617953539308/WN_M95L1_QBQiecuvhqpZVAbQ",
+  whatsapp: "https://us06web.zoom.us/webinar/register/2617953539425/WN_M95L1_QBQiecuvhqpZVAbQ",
+  "workshop-workflow": "https://us06web.zoom.us/webinar/register/4017953539556/WN_M95L1_QBQiecuvhqpZVAbQ",
+  instagram: "https://us06web.zoom.us/webinar/register/6217953539691/WN_M95L1_QBQiecuvhqpZVAbQ",
+  facebook: "https://us06web.zoom.us/webinar/register/4317953539836/WN_M95L1_QBQiecuvhqpZVAbQ",
+  "facebook-group": "https://us06web.zoom.us/webinar/register/4317953539836/WN_M95L1_QBQiecuvhqpZVAbQ",
+  tiktok: "https://us06web.zoom.us/webinar/register/8817953540029/WN_M95L1_QBQiecuvhqpZVAbQ",
 } as const;
