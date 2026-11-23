@@ -1,6 +1,6 @@
 export const workshop = {
   logoPath: "/sen-logo.png",
-  date: "25th Nov",
+  date: "26th Nov",
   time: "8 PM",
   duration: "90 minutes",
   vimeoVideoUrl: "https://player.vimeo.com/video/1203762169",
